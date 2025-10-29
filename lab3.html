@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота</title>
+    <link type="text/css" rel="stylesheet" href="css/style.css">
+    <link type="text/css" rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/lab3.css">
+    <script src="js/script.js" defer></script>
+    <script src="js/lab3/Workbook.js"></script>
+    <script src="js/lab3/Zagal.js"></script>
+    <script src="js/lab3/vyvid.js"></script>
+    <script src="css/lab3.css"></script>
+
+</head>
+
+<body>
+<main class="b-main">
+    <header class="b-header">
+        <h1>Лабораторна робота Nº1</h1>
+        <h2>Виконала студентка Березюк В.С.</h2>
+        <h2>Варіант №3</h2>
+    </header>
+
+    <ul class="menu-main">
+        <li><a href="index.html">Лабораторна робота Nº1</a></li>
+        <li><a href="lab2.html">Лабораторна робота Nº2</a></li>
+        <li><a href="lab3.html">Лабораторна робота Nº3</a></li>
+        <li><a href="">Лабораторна робота Nº4</a></li>
+    </ul>
+
+    <h2 class="zav">Завдання на лабораторну роботу</h2>
+    <div class="b-div-zadanie">
+        Базовий клас: Зошит (поле: назва, кількість аркушів -k);<br>Метод: Вартість: 15*k;<br>
+        Нащадок: Загальна (поле - матеріал обкладинки);<br>
+        Зміни в нащадках: Змінити вартість з урахуванням надбавки за обкладинку на
+        50грн.
+    </div>
+
+    <section class="container">
+        <!-- Блок для базового класу -->
+        <div class="block">
+            <h2>Базовий клас — Зошит</h2>
+            <label for="nameBase">Назва зошита:</label>
+            <input type="text" id="nameBase" placeholder="Назва зошита">
+
+            <label for="pagesBase">Кількість аркушів:</label>
+            <input type="number" id="pagesBase" placeholder="Кількість аркушів">
+
+            <button onclick="showResultBase()">Розрахувати</button>
+            <p id="resultBase"></p>
+        </div>
+
+        <!-- Блок для класу-нащадка -->
+        <div class="block">
+            <h2>Нащадок — Загальний зошит</h2>
+            <label for="nameChild">Назва зошита:</label>
+            <input type="text" id="nameChild" placeholder="Назва зошита">
+
+            <label for="pagesChild">Кількість аркушів:</label>
+            <input type="number" id="pagesChild" placeholder="Кількість аркушів">
+
+            <label for="coverChild">Матеріал обкладинки:</label>
+            <input type="text" id="coverChild" placeholder="Матеріал обкладинки">
+
+            <button onclick="showResultChild()">Розрахувати</button>
+            <p id="resultChild"></p>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>
+
